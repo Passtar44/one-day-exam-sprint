@@ -1,12 +1,18 @@
-# 一天考前冲刺
+# 明天考试，今天从第一章开始
 
-从第一章开始，把不会的作业题练到能独立做。
+> 数字信号处理，明天下午考。我现在连 `x[n]` 是什么意思都不知道，想冲 90 分。作业和 PPT 都发你了，从第一章第一题开始讲。
 
-## 怎么用
+这是我用 `one-day-exam-sprint` 的方式。先跟着算一道，换个条件，合上答案自己做。靠提示做出来的题，隔一会儿再做一遍。
 
-- **Codex**：把 [one-day-exam-sprint](one-day-exam-sprint/) 文件夹放进 `~/.agents/skills/`。把作业和课件放进工作目录，在对话里输入 `$one-day-exam-sprint`，再说清楚考什么、还有几个小时。
-- **ChatGPT**：把 [SKILL.md](one-day-exam-sprint/SKILL.md) 里的文字粘到新对话，上传作业和课件。
+比如第一章讲序列平移。题目给了 `y[n] = x[n − 1]`，我知道要右移，可一落笔就写反。那就先盯住一个数：原来在 `x[0]` 的 2，得让 `n − 1 = 0` 才能取到，所以它去了 `y[1]`。
 
-比如数字信号处理明天考，第一章的卷积题还不会：先让它拿作业第一题讲，连 `x[n]` 和 `h[n]` 是什么都说清楚。再换一道同类型的题，先别给答案，自己算完再对。
+换成 `z[n] = x[n + 2]`，那个 2 又去哪了？
 
-[完整示例](one-day-exam-sprint/references/playbook.md)
+[看完整例题和只剩一个上午时的安排](one-day-exam-sprint/references/playbook.md)
+
+## 怎么开始
+
+- **ChatGPT**：把 [SKILL.md](one-day-exam-sprint/SKILL.md) 的内容粘到新对话，上传作业、课件和考试范围，照开头那样说就行。
+- **Codex**：把 [one-day-exam-sprint](one-day-exam-sprint/) 整个文件夹放进 `~/.agents/skills/`，在放复习资料的目录里输入 `$one-day-exam-sprint`，告诉它几点得出门。
+
+作业做完，回 PPT 找老师讲过、作业没考到的地方。留一份没看过的卷子计时做。临出门说一句「最后一分钟」，只看今天反复错的两三处。
